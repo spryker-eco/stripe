@@ -11,7 +11,9 @@ use Spryker\Zed\Kernel\Communication\AbstractCommunicationFactory;
 use Spryker\Zed\MerchantUser\Business\MerchantUserFacadeInterface;
 use Spryker\Zed\Refund\Business\RefundFacadeInterface;
 use Spryker\Zed\Sales\Business\SalesFacadeInterface;
+use SprykerEco\Zed\Stripe\Communication\Router\StripeMerchantPortalRouter;
 use SprykerEco\Zed\Stripe\StripeDependencyProvider;
+use Symfony\Component\Routing\RouterInterface;
 
 /**
  * @method \SprykerEco\Zed\Stripe\StripeConfig getConfig()
@@ -34,5 +36,10 @@ class StripeCommunicationFactory extends AbstractCommunicationFactory
     public function getSalesFacade(): SalesFacadeInterface
     {
         return $this->getProvidedDependency(StripeDependencyProvider::FACADE_SALES);
+    }
+
+    public function createStripeMerchantPortalRouter(): RouterInterface
+    {
+        return new StripeMerchantPortalRouter();
     }
 }
