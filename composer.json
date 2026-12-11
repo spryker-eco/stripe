@@ -19,6 +19,7 @@
         "spryker/payment-app": "^2.4.0",
         "spryker/payment-extension": "^1.1.0",
         "spryker/refund": "^5.0.0",
+        "spryker/router-extension": "^1.0.0",
         "spryker/sales": "^11.78.0",
         "spryker/sales-payment-detail": "^1.5.0",
         "spryker/sales-payment-merchant-extension": "^1.1.0",
